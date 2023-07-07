@@ -74,7 +74,7 @@ NOTE: AMV Tracker cannot differentiate between AMV and non-AMV entries on an edi
 ### By YouTube playlist
 ![Fetch by profile](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-playlist-fetch.png)
 
-You can paste the URL to any public YouTube playlist and AMV Tracker will fetch all the videos on that playlist and import them into your database.
+You can paste the URL to any public YouTube playlist and AMV Tracker will fetch all the videos on that playlist and import them into your database. If you have one or more Custom Lists already created before using this function, you will also be given the option to put all these videos into one of them.
 
 NOTE: For both of the above options, if you check the "Overwrite existing extries" checkbox, and AMV Tracker detects that a video it is attempting to import is already in your database, it will overwrite any conflicting fields with the information it finds during its fetch. If "Overwrite existing entries" is left unchecked, any duplicate entries it detects will simply be ignored and whatever you already have in your database will remain untouched.
 
