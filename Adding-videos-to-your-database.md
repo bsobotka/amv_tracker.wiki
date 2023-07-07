@@ -43,13 +43,13 @@ This tab is where you will enter all of the publicly available information about
 
 ### My rating/tags/comments
 
-![My rating/tags/comments](https://github.com/bsobotka/amv_tracker/blob/main/md_images/my-rating-tags-comments.png)
+![My rating/tags/comments](https://github.com/bsobotka/amv_tracker/blob/main/md_images/vid-entry-my-rating-tags-comments.png)
 
 This tab is to input your own personal feedback on the video, including a rating you can assign (out of 10), marking the video as notable or as a favorite, adding tags, and writing your own notes on the video.
 * **My rating**: This is a rating you can assign to the video to denote how much you like it. Ratings are at intervals of 0.5 on a scale of 0 - 10.
 * **Notable/Favorite**: These are checkboxes you can use to identify videos of note (whatever that means to you), or to easily mark your "favorite" videos. Both of these can be used to easily find such videos via [filtering]() later.
 * **Apply custom logic**: Custom tag logic can be set in the [Video entry]() section of AMV Tracker's [Settings](). This function allows you to auto-tag videos based on other fields within AMV Tracker being filled out in certain ways, in order to make tagging videos easier. Clicking this button will run through any active filter logic and apply tags as instructed. <ins>PLEASE NOTE: clicking this button will erase any existing tags and overwrite them based on your defined logic -- thus it's best to click this button BEFORE any other tags have been applied.</ins>
-* **Tags**: Here you can select any tags you feel apply to the video you are entering. Tags can be created and defined in the [Tag management]() section of AMV Tracker's [Settings](). Clicking the corresponding ![Clear tags](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-delete-text.png) button will clear all tags from that row.
+* **Tags**: Here you can select any tags you feel apply to the video you are entering. Tags and tag groups can be created and defined in the [Tag management]() section of AMV Tracker's [Settings](). Clicking the corresponding ![Clear tags](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-delete-text.png) button will clear all tags from that row.
 * **Personal comments/notes**: This is a free text entry field where you can make any notes or comments you want on the video being entered.
 
 ### Submission rules
