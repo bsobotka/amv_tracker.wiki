@@ -6,12 +6,12 @@ In this window you are able to make changes to the way AMV Tracker functions, as
 * **Generate thumbs from files**: This will run through every video entered in AMV Tracker and, for those with local file paths specified, will generate random thumbnails from those video files. NOTE: You will need ffmpeg.exe and ffprobe.exe in your AMV Tracker base directory (see further details under the [install instructions]()). Please also note that this function can take a long time if processing through many videos.
 
 # Video entry
-## 1. Data checking
+## Data checking
 * **NOTE: If you make any changes on this tab, please make sure to press the "Save" button before exiting out of the Settings window.**
 * **Data checking**: AMV Tracker can perform "checks" on manual video entries to ensure that you are not forgetting to put data in certain fields, so that your data remains clean and consistently populated. The fields listed here are the ones that can be subject to these checks -- check the boxes that you would like to include.
 * **'Checks enabled' default setting**: On the [Submission rules](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#submission-rules) tab on manual video entry, there is a checkbox which, if checked, will initiate the data checks described above. With this option you can define its default setting on each new video entry.
 
-## 2. Video entry automation
+## Video entry automation
 * **Link pseudonyms to existing entries**: If checked, AMV Tracker will automatically check for any other entries by the provided editor username -- if it finds any, it will automatically populate your new entry with all provided pseudonyms from the existing entries (if there are any). Similarly, if you provide a new pseudonym in an entry, AMV Tracker will update existing entries with the new pseudonym.
 * **Auto-populate song genre**: If checked, AMV Tracker will auto-populate the song genre field if the provided artist name has been used in at least one previous database entry. If multiple genres have been assigned to this artist in previous entries, AMV Tracker will select the one that occurs the most frequently.
 * **Set mutually exclusive tags**: Within tag groups, you can select tags to be "mutually exclusive", meaning if one tag is checked, one or more other tags are automatically disabled and cannot be selected on video entry. Making good use of this feature can greatly speed up tag entry and ensure consistent tag usage.
