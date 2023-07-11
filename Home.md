@@ -15,9 +15,9 @@ The main window which you will be spending most of your time in looks like this,
         * [Add single video](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#single-video-entry)
         * [Download video data from YouTube channel or AnimeMusicVideos.org editor profile](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#by-youtube-channel-or-amvorg-editor-profile)
         * [Download video data from public YouTube playlist](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#by-youtube-playlist)
-    2. [View type]()
-        * List view
-        * Detail view
+    2. [View type](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types)
+        * [List view](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#list-view)
+        * [Detail view](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#detail-view)
     3. Misc AMV Tracker functions
         * [Check for update]()
         * [Settings]()
@@ -31,7 +31,7 @@ The main window which you will be spending most of your time in looks like this,
         * [Mass edit]() the filtered videos
         * [Add all filtered videos to a custom list]()
         * Export filtered list to a .csv file
-3. Video list (this may look different depending on your [view type]())
+3. [Video list](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types) (this may look different depending on your view type)
 4. [Advanced filters]()
 5. Status bar which shows persistent AMV Tracker information
     1. AMV Tracker version number
