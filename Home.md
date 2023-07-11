@@ -11,10 +11,10 @@ The main window which you will be spending most of your time in looks like this,
 ![Main window](https://github.com/bsobotka/amv_tracker/blob/main/md_images/01_mainwindow.png)
 
 1. Top ribbon, which can be further subdivided into three sections:
-    1. [Video entry]()
-        * [Add single video]()
-        * [Download video data from YouTube channel or AnimeMusicVideos.org editor profile]()
-        * [Download video data from public YouTube playlist]()
+    1. [Video entry](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database)
+        * [Add single video](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#single-video-entry)
+        * [Download video data from YouTube channel or AnimeMusicVideos.org editor profile](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#by-youtube-channel-or-amvorg-editor-profile)
+        * [Download video data from public YouTube playlist](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#by-youtube-playlist)
     2. [View type]()
         * List view
         * Detail view
