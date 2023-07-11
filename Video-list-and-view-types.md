@@ -1,3 +1,4 @@
+# Video list
 In the center of AMV Tracker's main window is a list of videos. By default (i.e. unfiltered), this will display all the videos you have entered into the "Main database" of AMV Tracker, although as you change between the Sub-DB and Custom List radio buttons, switch sub-DBs, and/or add filters (either [basic]() or [advanced]()) the makeup of this list will change. In addition, depending on your **view type**, the way this list of videos is visually presented changes. Below we will explore the two view types, [List View]() and [Detail View]().
 
 NOTE: There are two ways to switch your view type: the first is in the [Search display]() tab in [Settings]() -- there is a dropdown menu at the top that allows you to choose which view type to use. The other (and probably easier) way to switch is by clicking either of the two buttons in the middle of the top ribbon on the main window, that look like this:
