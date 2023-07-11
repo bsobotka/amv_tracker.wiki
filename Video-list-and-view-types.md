@@ -1,5 +1,8 @@
 # Video list
-In the center of AMV Tracker's main window is a list of videos. By default (i.e. unfiltered), this will display all the videos you have entered into the "Main database" of AMV Tracker, although as you change between the Sub-DB and Custom List radio buttons, switch sub-DBs, and/or add filters (either [basic]() or [advanced]()) the makeup of this list will change. In addition, depending on your **view type**, the way this list of videos is visually presented changes. Below we will explore the two view types, [List View]() and [Detail View]().
+In the center of AMV Tracker's main window is a list of videos. By default (i.e. unfiltered), this will display all the videos you have entered into the "Main database" of AMV Tracker, although as you change between the Sub-DB and Custom List radio buttons, switch sub-DBs, and/or add filters (either [basic]() or [advanced]()) the makeup of this list will change. The video list is the primary way of presenting you with the data within your database, although the way this actually looks will change depending on your view type.
+
+# View types
+The view type determines *how* the data within your database is presented to the user. Below we will explore the two view types, [List View](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#list-view) and [Detail View](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#detail-view).
 
 NOTE: There are two ways to switch your view type: the first is in the [Search display]() tab in [Settings]() -- there is a dropdown menu at the top that allows you to choose which view type to use. The other (and probably easier) way to switch is by clicking either of the two buttons in the middle of the top ribbon on the main window, that look like this:
 
@@ -8,7 +11,7 @@ NOTE: There are two ways to switch your view type: the first is in the [Search d
 
 Whichever method you use, when closed, AMV Tracker will reopen with the most recent view type you had selected.
 
-# List View
+## List View
 The default view, this displays all your database's entries in a spreadsheet-like view, and looks like this:
 
 ![List View](https://github.com/bsobotka/amv_tracker/blob/main/md_images/video-list-list-view.png)
@@ -22,7 +25,7 @@ The default view, this displays all your database's entries in a spreadsheet-lik
 * Columns can be sorted by clicking on the header. By default and anytime a search is executed/refreshed, this view is sorted first alphabetically by editor username, and second by video title.
 * **PLEASE NOTE:** List View can take several seconds to load, especially as your database grows larger and/or you add more columns to be visible. If your database ever grows into the tens of thousands, List View may become an inefficient method for displaying your data.
 
-# Detail View
+## Detail View
 Detail View is an alternative way to view video entries, by providing all video information as well as a video thumbnail in a condensed, easily navigable format. Video entries are listed in [Editor name - Video title] format in a list on the left side, and the central view will update based on which video you have selected in the list.
 
 ![Detail View](https://github.com/bsobotka/amv_tracker/blob/main/md_images/video-list-detail-view.png)
