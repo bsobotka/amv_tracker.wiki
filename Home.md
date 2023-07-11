@@ -31,7 +31,7 @@ The main window which you will be spending most of your time in looks like this,
         * [Mass edit]() the filtered videos
         * [Add all filtered videos to a custom list]()
         * Export filtered list to a .csv file
-3. [Video list](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types) (this may look different depending on your view type)
+3. [Video list](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#video-list) (this may look different depending on your view type)
 4. [Advanced filters]()
 5. Status bar which shows persistent AMV Tracker information
     1. AMV Tracker version number
