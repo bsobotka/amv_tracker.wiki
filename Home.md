@@ -20,7 +20,7 @@ The main window which you will be spending most of your time in looks like this,
         * [Detail view](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#detail-view)
     3. Misc AMV Tracker functions
         * [Check for update]()
-        * [Settings]()
+        * [Settings](https://github.com/bsobotka/amv_tracker/wiki/Settings)
 2. Search options
     1. Top-level filters to select the desired [sub-DB]() or [Custom List]() to search within
     2. [Basic filters]()
