@@ -1,11 +1,17 @@
 In this window you are able to make changes to the way AMV Tracker functions, as well as to manage your library and tag data. Each tab in Settings is explored in detail here. You can access AMV Tracker's settings by clicking on this button: ![Settings](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-settings.png). Below we will explore each tab within the Settings module in turn.
 
 # Data import
+
+![Data import](https://github.com/bsobotka/amv_tracker/blob/main/md_images/settings-data-import.png)
+
 * **Fetch amv.org data**: This will run through every video entered in AMV Tracker and, for those with AMV.org video profile URLs provided, will fetch all video data from those URLs. This function is most useful if you are [importing]() a database from a v1 version of AMV Tracker and had entered video profile URLs in that database, and you want to fetch additional data that may not have been available to record in AMV Tracker v1.
 * **DL thumbs from YouTube**: This will run through every video entered in AMV Tracker and, for those with YouTube video URLs, will download the thumbnails for those videos.
 * **Generate thumbs from files**: This will run through every video entered in AMV Tracker and, for those with local file paths specified, will generate random thumbnails from those video files. NOTE: You will need ffmpeg.exe and ffprobe.exe in your AMV Tracker base directory (see further details under the [install instructions]()). Please also note that this function can take a long time if processing through many videos.
 
 # Video entry
+
+![Data import](https://github.com/bsobotka/amv_tracker/blob/main/md_images/settings-video-entry.png)
+
 ## Data checking
 * **NOTE: If you make any changes on this tab, please make sure to press the "Save" button before exiting out of the Settings window.**
 * **Data checking**: AMV Tracker can perform "checks" on manual video entries to ensure that you are not forgetting to put data in certain fields, so that your data remains clean and consistently populated. The fields listed here are the ones that can be subject to these checks -- check the boxes that you would like to include.
