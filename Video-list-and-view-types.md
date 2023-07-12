@@ -30,7 +30,7 @@ Detail View is an alternative way to view video entries, by providing all video 
 
 ![Detail View](https://github.com/bsobotka/amv_tracker/blob/main/md_images/video-list-detail-view.png)
 
-* At the top is the thumbnail, which you can either download from YouTube or generate from a local vide file. See [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) (scroll down to "Thumbnail" bullet point) for details on how to do this.
+* At the top is the thumbnail, which you can either download from YouTube or generate from a local video file. See [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) (scroll down to "Thumbnail" bullet point) for details on how to do this.
 * Below the thumbnail is a horizontal ribbon with several buttons that provide different functions for the selected video, as well as additional video information.
     * ![Edit video info](https://github.com/bsobotka/amv_tracker/blob/main//md_images/icon-md-edit.png) **Edit entry**: Clicking this cell will bring up the video information (which can be read about more [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#single-video-entry)), and you can edit the details of the video entry in this window.
     * ![Play video](https://github.com/bsobotka/amv_tracker/blob/main//md_images/icon-md-play.png) **Play video**: If this button is enabled, that means that you have specified a local file path and you can click it to launch the video in your default media player.
