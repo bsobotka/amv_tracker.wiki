@@ -123,3 +123,15 @@ This box lists out all of the tags that you have defined within the selected tag
 
 ## Tag description
 This is a free text entry field you can use to write a short description about what this tag denotes. It is entirely optional. Hovering your mouse over a tag checkbox in any tag selection window within AMV Tracker will pop up whatever you have written in here for that tag. You must click the "Save desc." button below the text box for any changes you make to the text in order for those changes to stick.
+
+# Library management
+
+![Search display](https://github.com/bsobotka/amv_tracker/blob/main/md_images/settings-library-management.png)
+
+This tab allows you to mass-edit specific data to easily correct misspellings, or to remove no longer used data. There are four different fields that contain this kind of data:
+* Editor username
+* Song artist
+* Song genre
+* Video footage
+
+Select any one of these to see all corresponding entries. Click on any one of them to either rename it to something different (all video entries in your database which have that data will be updated with the new name/spelling), or to delete it (that data will be cleared from all existing entries). PLEASE NOTE: Because "Primary editor username" is a required field on all video entries, you cannot delete usernames, you can only rename them.
