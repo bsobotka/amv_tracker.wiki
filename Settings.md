@@ -19,8 +19,7 @@ Below we will explore each tab within the Settings module in turn.
 ## Data checking
 **NOTE: If you make any changes on this tab, please make sure to press the "Save" button before exiting out of the Settings window.**
 
-* **Data checking**: AMV Tracker can perform "checks" on manual video entries to ensure that certain fields are populated and you are not forgetting to enter data, so that your video entries remain clean and consistently populated. The fields listed here are the ones that can be subject to these inspections-- check the boxes that you would like to include. PLEASE NOTE: Tag fields will be grayed out if there are no tags defined within those tag groups. Please see the [Tag management]() section below for details on how to add tags to a tag group.
-
+* **Data checking**: AMV Tracker can perform "checks" on manual video entries to ensure that certain fields are populated and you are not forgetting to enter data, so that your video entries remain clean and consistently populated. The fields listed here are the ones that can be subject to these inspections-- check the boxes that you would like to include. PLEASE NOTE: Tag fields will be grayed out if there are no tags defined within those tag groups. Please see the [Tag management](https://github.com/bsobotka/amv_tracker/wiki/Settings#tag-management) section below for details on how to add tags to a tag group.
 * **'Checks enabled' default setting**: On the [Submission rules](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#submission-rules) tab on manual video entry, there is a checkbox which, if checked, will initiate the data checks described above. With this option you can define its default setting on each new video entry.
 
 ## Video entry automation
