@@ -43,3 +43,28 @@ This tab allows you to customize how AMV Tracker's main window -- specifically t
 * **Show duration in min/sec**: (Affects List View only.) If the Duration column is visible in List View and this button is checked, the video duration will be displayed in a min/sec format (for example, 3 min 10 sec). If it is unchecked, it will instead show the duration in seconds (using the previous example, 190). PLEASE NOTE: Due to the way sorting works in the particular PyQt class used to display videos in List View, sorting duration in List View will only work properly if this box is <u>unchecked</u>.
 
 * **Date format**: Select the format you would like date fields to be displayed in throughout AMV Tracker. PLEASE NOTE: Due to the way sorting works in the particular PyQt class used to display videos in List View, sorting by dates in List View will not work properly if the dd/MM/yyyy format is selected.
+
+# Database management
+
+![Search display](https://github.com/bsobotka/amv_tracker/blob/main/md_images/settings-data-management.png)
+
+This tab is where you will find all functions relating to managing your databases and sub-databases at a high level.
+
+* **Import data from -->**: Click this button to import data from an old version of AMV Tracker. Please see [these instructions](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#import-from-previous-version-of-amv-tracker) for further details. *NOTE: I have plans to allow the user to import data from e.g. a CSV file, however it is not implemented and may or may not be included in future updates. If that functionality is ever added, I will edit this with instructions on how to use that feature.*
+
+* **Export to CSV**: Click this button to select one of your sub-databases from which you would like to export all data.
+
+## Database operations
+In AMV Tracker lexicon, a "database" is an [SQLite](https://www.sqlite.org/index.html) file (extension .db) that has been specifically designed to work with AMV Tracker. The database contains all the videos you enter along with all of their data. It also contains every ["sub-database"]() besides the main one, as well as your tag data, [custom tag logic](https://github.com/bsobotka/amv_tracker/wiki/Settings#video-entry-automation), custom lists, and DB-specific settings. It is generally recommended to work within a single database for all of your video entries, and leverage sub-databases (see below) if you wish to keep certain types of entries separate from others; however, you can create new DB files and switch between them here.
+
+* **Create new database**: This will create a new AMV Tracker database with all default settings. Click the button and a window will pop up prompting you to select the directory to save the new file in; after this, you will be prompted to name the file, and then asked if you want to set that new database as the current working database (see next bullet point).
+
+* **Select working database**: Click this button to select a different .db file to set as the current working database (in other words, the database file that AMV Tracker will load and read off of). You can use this function to switch between .db files, if you are working with more than one.
+
+* **Create backup**: Clicking this button will create a backup copy of the current working database. Backups are stored in Your_AMV_Tracker_directory/db_files/backups, and are named with the format current_db_filename__BACKUP_[YYYY_MM_DD].db, with the date format specifying the day that the backup file was created.
+
+* **Restore backup**: Clicking this button will open a window prompting you to select the backup file you would like to restore. **Restoring a backup file will overwrite your current working database with the backed-up version, and this cannot be undone. Please be careful when using this function.** If you have not created a backup for the current working database, or if you have renamed the file or moved it out of the AMV Tracker/db_files/backups directory, AMV Tracker will tell you that there are no backups to restore and no action has been taken.
+
+* **Delete backups**: Clicking this button will list all of the backup files found in the AMV Tracker/db_files/backups directory (regardless of if they are related to the current working database file or not) -- you can select as many as you like to delete.
+
+## Sub-database operations
