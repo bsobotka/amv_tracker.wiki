@@ -19,7 +19,8 @@ Below we will explore each tab within the Settings module in turn.
 ## Data checking
 **NOTE: If you make any changes on this tab, please make sure to press the "Save" button before exiting out of the Settings window.**
 
-* **Data checking**: AMV Tracker can perform "checks" on manual video entries to ensure that certain fields are populated and you are not forgetting to enter data, so that your video entries remain clean and consistently populated. The fields listed here are the ones that can be subject to these inspections-- check the boxes that you would like to include.
+* **Data checking**: AMV Tracker can perform "checks" on manual video entries to ensure that certain fields are populated and you are not forgetting to enter data, so that your video entries remain clean and consistently populated. The fields listed here are the ones that can be subject to these inspections-- check the boxes that you would like to include. PLEASE NOTE: Tag fields will be grayed out if there are no tags defined within those tag groups. Please see the [Tag management]() section below for details on how to add tags to a tag group.
+
 * **'Checks enabled' default setting**: On the [Submission rules](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#submission-rules) tab on manual video entry, there is a checkbox which, if checked, will initiate the data checks described above. With this option you can define its default setting on each new video entry.
 
 ## Video entry automation
@@ -90,3 +91,30 @@ Custom Lists are lists of video entries that you can curate from entries within 
 * **Rename Custom List**: If you have created at least one Custom List, this function will allow you to rename it.
 
 * **Delete Custom Lists**: Click this button to bring up all of your Custom Lists. You can then choose which list(s) you would like to delete. PLEASE NOTE: Deleting a Custom List <u>does not</u> remove any of its video entries from your database, it simply removes the Custom List itself.
+
+# Tag management
+
+![Search display](https://github.com/bsobotka/amv_tracker/blob/main/md_images/settings-tag-management.png)
+
+Tags are one of AMV Tracker's most powerful tools. Tags allow you to categorize your videos based on any number of criteria, which can make it incredibly easy to locate or isolate specific video entries at a later date. Smart and consistent usage of tags is important to having a database that is easy to navigate and parse. AMV Tracker allows you to create up to six individual tag groups, each of which can contain as many tags as you like. You are also able to add a "Tag description" that will display when you hover over the corresponding tag checkbox anytime you bring up a tag selection screen.
+
+## Tag groups
+These are the "containers" for various groupings of tags. An example can be seen in the above screenshot, which shows three defined tag groups: Genres, General tags, and FX tags (although you can create any groups that you like). AMV Tracker ships with a default "Genre" tag group, which you can completely change, add to, or remove from as you like. The "Rename" button beneath the list of tag groups allows you to rename the selected tag group. You cannot have multiple tag groups with the same name.
+
+## Tags
+This box lists out all of the tags that you have defined within the selected tag group (you must click on one of the tag groups to populate this list). You can add as many tags as you like to each tag group. Below the list of tags are a number of buttons:
+
+* **Up/Down**: These buttons will move the selected tag up or down the list. The order that the tags are displayed in here determines the order that the tags will be displayed whenever you bring up a tag selection window elsewhere in AMV Tracker.
+
+* **Sort alphabetically**: By default, as you add tags to the list, each new tag will be put at the bottom of the list. You can use this button to automatically sort all the tags alphabetically.
+
+* **Add**: Click this button to add and name a new tag.
+
+* **Remove**: Select a tag to enable this button. Click "Remove" to delete the tag from this tag group. **PLEASE NOTE: REMOVING A TAG WILL ALSO REMOVE THAT TAG FROM ALL VIDEO ENTRIES IT IS FOUND ON. THIS CANNOT BE UNDONE.**
+
+* **Move**: If you want to move a tag from one tag group to another, click this button and select the tag group to move the tag to. This will also move that tag to the new tag field on all video entries that the tag is found on.
+
+* **Rename**: Select a tag and click this button to rename it. The tag will be updated on all video entries it is found in within your database.
+
+## Tag description
+This is a free text entry field you can use to write a short description about what this tag denotes. It is entirely optional. Hovering your mouse over a tag checkbox in any tag selection window within AMV Tracker will pop up whatever you have written in here for that tag. You must click the "Save desc." button below the text box for any changes you make to the text in order for those changes to stick.
