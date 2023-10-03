@@ -68,3 +68,25 @@ In AMV Tracker lexicon, a "database" is an [SQLite](https://www.sqlite.org/index
 * **Delete backups**: Clicking this button will list all of the backup files found in the AMV Tracker/db_files/backups directory (regardless of if they are related to the current working database file or not) -- you can select as many as you like to delete.
 
 ## Sub-database operations
+A sub-database is where your video entries live within the [database](https://github.com/bsobotka/amv_tracker/wiki/Settings#database-operations) file. You can have one sub-DB (called "Main database") or multiple sub-DBs, depending on your wants/needs. It can be useful to create multiple sub-DBs to better organize/categorize your video entries (for example, your main database for AMVs, and a sub-DB for non-anime music videos), but working within a single sub-DB is valid as well. Here you will find all functions related to creating and managing your sub-DBs and the data within them.
+
+* **Add sub-DB**: Click this button to add a new sub-DB to your database file, and to name it.
+
+* **Rename sub-DB**: Click this button to rename any one of your existing sub-DBs. Please note that "Main database" cannot be renamed.
+
+* **Delete sub-DB**: Click this button to delete any of your existing sub-DBs (which will remove all video entries within them). Please note that you cannot delete "Main database", and if that is your only sub-DB, you will be shown an error message when you click this button.
+
+* **Clear all data**: Click this button to remove all video entries from the selected sub-DBs, but still keep the sub-DBs themselves.
+
+* **Clear select data**: This function allows you to mass-delete data from selected fields within a given sub-database. PLEASE NOTE: Not all entry fields in AMV Tracker are mass-editable, and thus there are some fields which are not available in this function.
+
+## Custom List operations
+Custom Lists are lists of video entries that you can curate from entries within your database (videos can be added to a Custom List regardless of which sub-DB they reside in). This can be used to e.g. create playlists for yourself, or to easily group videos into favorites categories.
+
+* **Import Custom Lists**: If you used v1 of AMV Tracker, you can follow the prompts to import any Custom Lists you created in that version of the program. **PLEASE NOTE: This will only work properly if you use this function after having [imported data from a previous version of AMV Tracker](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#import-from-previous-version-of-amv-tracker) and setting that database as the current working database.**
+
+* **Create new Custom List**: Create and name a new Custom List.
+
+* **Rename Custom List**: If you have created at least one Custom List, this function will allow you to rename it.
+
+* **Delete Custom Lists**: Click this button to bring up all of your Custom Lists. You can then choose which list(s) you would like to delete. PLEASE NOTE: Deleting a Custom List <u>does not</u> remove that video entry from your database, it simply removes it from being listed in the selected Custom List.
