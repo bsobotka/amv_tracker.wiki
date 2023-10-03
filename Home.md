@@ -1,11 +1,6 @@
-Welcome to the wiki for AMV Tracker! Here you will find a detailed description of all of AMV Tracker's functions. Below are two separate "Tables of Contents" to help you navigate through this wiki -- first a list of the functions AMV Tracker provides, and second by exploring the actual layout of AMV Tracker's main window, to help you understand what each button does. Both Tables of Contents will cover all of AMV Tracker's functions, so feel free to refer to whichever you feel more comfortable with.
+Welcome to the wiki for AMV Tracker! Here you will find a detailed description of all of AMV Tracker's functions. Below is a screenshot of AMV Tracker's main window and all the functions it contains. Everything you want to do in AMV Tracker can be accessed from or viewed in this main window, so use this (or the Table of Contents to the right) to help you find details on all of AMV Tracker's functionality.
 
-# Table of Contents (by AMV Tracker function)
-1. test
-2. test
-3. test
-
-# Table of Contents (by main window layout)
+# Main Window
 The main window which you will be spending most of your time in looks like this, and can be broadly separated into five different sections:
 
 ![Main window](https://github.com/bsobotka/amv_tracker/blob/main/md_images/01_mainwindow.png)
