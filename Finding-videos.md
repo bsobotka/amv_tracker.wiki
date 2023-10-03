@@ -1,6 +1,6 @@
 Once you have entered some videos into AMV Tracker, you will want to be able to easily locate them later, especially as your database grows larger and larger. To facilitate this, AMV Tracker has many quick-and-easy-to-use search options. We'll start by looking at the left side of the main window:
 
-![Settings](https://github.com/bsobotka/amv_tracker/blob/main/md_images/left-side-filters-1.png)
+![Left side filters](https://github.com/bsobotka/amv_tracker/blob/main/md_images/left-side-filters-1.png)
 
 # Sub-DBs vs. Custom Lists radio buttons
 ## Sub-DBs radio button
@@ -41,3 +41,17 @@ If you have the "Sub-DBs" radio button checked, you will have access to a number
 * **Video length**: Shows all videos whose duration (in seconds) falls within the selected range.
 
 * **Year released**: Shows all videos whose release date falls within the selected year.
+
+# Stats for displayed videos and 'mass functions'
+
+![Stats for displayed videos](https://github.com/bsobotka/amv_tracker/blob/main/md_images/stats-for-displayed-videos.png)
+
+This box shows a handful of basic statistics on the videos displayed in the [video list](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#video-list), and updates as the makeup of the video list changes.
+
+Below the stats box is a series of five buttons, all of which act on the specific list of videos that are currently displayed/being filtered. Let's walk through what each of them does:
+
+* **Play random video** ![Play random](https://github.com/bsobotka/amv_tracker/blob/main/md_images/mass-function-play-random.png): Randomly select a video from this list which is stored locally and play it. If there are no local video filepaths specified in any of the filtered video entries (see [this](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) for details on how to add a local filepath to a video entry), you will get an error message and no action will be taken.
+
+* **Open random YouTube link** ![YouTube random](https://github.com/bsobotka/amv_tracker/blob/main/md_images/mass-function-yt-random.png): Randomly select a video from this list which has a YouTube link specified and open that link. If there are no YouTube URLs specified in any of the filtered video entries (see [this](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) for details on how to add a YouTube URL to a video entry), you will get an error message and no action will be taken.
+
+* **Mass edit** ![Mass edit](https://github.com/bsobotka/amv_tracker/blob/main/md_images/mass-function-edit.png): 
