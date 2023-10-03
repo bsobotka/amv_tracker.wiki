@@ -81,7 +81,7 @@ A sub-database is where your video entries live within the [database](https://gi
 * **Clear select data**: This function allows you to mass-delete data from selected fields within a given sub-database. PLEASE NOTE: Not all entry fields in AMV Tracker are mass-editable, and thus there are some fields which are not available in this function.
 
 ## Custom List operations
-Custom Lists are lists of video entries that you can curate from entries within your database (videos can be added to a Custom List regardless of which sub-DB they reside in). This can be used to e.g. create playlists for yourself, or to easily group videos into favorites categories.
+Custom Lists are lists of video entries that you can curate from entries within your database (videos can be added to a Custom List regardless of which sub-DB they reside in). This can be used to e.g. create playlists for yourself, or to easily group videos into "favorites" or "best of" categories.
 
 * **Import Custom Lists**: If you used v1 of AMV Tracker, you can follow the prompts to import any Custom Lists you created in that version of the program. **PLEASE NOTE: This will only work properly if you use this function after having [imported data from a previous version of AMV Tracker](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#import-from-previous-version-of-amv-tracker) and setting that database as the current working database.**
 
