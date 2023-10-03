@@ -89,4 +89,4 @@ Custom Lists are lists of video entries that you can curate from entries within 
 
 * **Rename Custom List**: If you have created at least one Custom List, this function will allow you to rename it.
 
-* **Delete Custom Lists**: Click this button to bring up all of your Custom Lists. You can then choose which list(s) you would like to delete. PLEASE NOTE: Deleting a Custom List <u>does not</u> remove that video entry from your database, it simply removes it from being listed in the selected Custom List.
+* **Delete Custom Lists**: Click this button to bring up all of your Custom Lists. You can then choose which list(s) you would like to delete. PLEASE NOTE: Deleting a Custom List <u>does not</u> remove any of its video entries from your database, it simply removes the Custom List itself.
