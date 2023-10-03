@@ -16,15 +16,15 @@ The main window which you will be spending most of your time in looks like this,
     3. Misc AMV Tracker functions
         * [Check for update]()
         * [Settings](https://github.com/bsobotka/amv_tracker/wiki/Settings)
-2. Search options
+2. [Search options](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos)
     1. Top-level filters to select the desired [sub-DB](https://github.com/bsobotka/amv_tracker/wiki/Settings#sub-database-operations) or [Custom List](https://github.com/bsobotka/amv_tracker/wiki/Settings#custom-list-operations) to search within
-    2. [Basic filters]()
+    2. [Basic filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#basic-filters)
     3. Basic stats for the videos in the filtered list (section 3 in the image above)
-    4. Five additional functions that act on the filtered list:
+    4. [Five additional functions](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#stats-for-displayed-videos-and-mass-functions) that act on the filtered list:
         * Play a random locally-stored video from the filtered videos
         * Go to a random video on YouTube from the filtered videos
-        * [Mass edit]() the filtered videos
-        * [Add all filtered videos to a custom list]()
+        * Mass edit the filtered videos
+        * Add all filtered videos to a custom list
         * Export filtered list to a .csv file
 3. [Video list](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#video-list) (this may look different depending on your view type)
 4. [Advanced filters]()
