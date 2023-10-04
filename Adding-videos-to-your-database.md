@@ -56,7 +56,7 @@ This tab is where you will enter all of the publicly available information about
 
 * **Video footage used**: As you enter more and more videos into AMV Tracker, you will be able to select already-entered footage by either double-clicking the text box or starting to type the footage name and selecting it from the popup. If the footage is not already represented in the database, type it out and then click the "+" button to add it.
 
-* **Song genre**: If you are unsure what genre a song is, enter the artist name and click the "[?]" link next to the "Song genre" text box to look the artist up on RateYourMusic, which should provide good suggestions.
+* **Song genre**: If you are unsure what genre a song is, enter the artist name and click the "[?]" link next to the "Song genre" text box to look the artist up on [RateYourMusic](https://rateyourmusic.com/), which should provide good suggestions.
 
 ### My rating/tags/comments
 
