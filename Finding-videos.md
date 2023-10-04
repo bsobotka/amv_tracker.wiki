@@ -82,3 +82,22 @@ Below this are a bunch of text edit boxes and dropdown menus (henceforth referre
 * ![Mass add to CL](https://github.com/bsobotka/amv_tracker/blob/main/md_images/mass-function-add-to-cl.png) **Add to Custom List**: Add all filtered videos to a [Custom List](https://github.com/bsobotka/amv_tracker/wiki/Settings#custom-list-operations).
 
 * ![Export filtered](https://github.com/bsobotka/amv_tracker/blob/main/md_images/mass-function-export.png) **Export filtered videos**: Export all filtered video entries to a .csv file.
+
+# Advanced filters
+There are instances where you might want to get more specific with the videos (or types of videos) you are searching for that goes beyond what the [basic filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#basic-filters) can provide. This might include inputting specific date ranges to find videos released in a certain timeframe; or it could mean using looser constraints on text fields to find a broader range of videos; it could also mean combining filters using boolean logic to expand or narrow your search in very particular ways. Luckily, advanced filters can do all of this.
+
+Advanced filters can be found on the right side of the main window:
+
+![Advanced filters](https://github.com/bsobotka/amv_tracker/blob/main/md_images/right-side-filters-1.png)
+
+As you can see, you can add up to six advanced filters at a time. To add a filter, click the "Add filter" button at the top. Doing so will bring up another screen that presents a dropdown allowing you to select any field found on a video entry. From there, and depending on the type of field it is, you will be shown multiple radio buttons and (in most cases) an edit area where you can either type in text, select a value from one or more dropdown menus, or enter a tag select screen to choose tags to search for. The radio buttons in all cases will determine the logic that AMV Tracker uses to search for matches based on that criteria.
+
+You can add up to six filters in this way. As you add the filters, the text boxes will display the field, search parameters, and your customized input so you can see exactly what each filter in turn looks like. Clicking the "EXCLUDE" checkbox next to any filter will find all video entries that DON'T match the given filter rule.
+
+You can also select AND/OR logic here by choosing one or the other from the dropdown right below the "Add filter" button. "Match ALL filters" means that all your selected filters must be found to be True in order for a video to be displayed once the filters are applied. "Match ANY filters" means that as long as any one of your rules returns True, the video will be included in the search results. You can see how AMV Tracker will consider the filters (along with any which have the "EXCLUDE" checkbox checked) by looking at the "Filter logic" text box at the bottom of the box -- you cannot edit this directly, it is only there to show you what the logic will look like.
+
+Once you have added all the filters that you want, click "Apply filters" and AMV Tracker will display the videos that meet your provided filter criteria. Click "Clear filters" to reset all filters in AMV Tracker and un-filter your video list.
+
+IMPORTANT NOTE: Advanced filters can be combined with basic filters! If you have already selected a basic filter on the left, and you enter and apply one or more advanced filters on the right, the right-side filters will only be searching through the list of videos that is shown by the basic filters (and vice versa, if you enter advanced filters first).
+
+There is one other powerful function here, called **Iterative filters**. Normally, when you press the "Clear filters" button, all filters are un-applied on the left and right sides. However, clicking "Iterative filters" will keep your filtered list intact, and will allow you to add more advanced filters to continue reducing your list of videos, in case (for example) six filters wasn't enough, or in case you want to combine AND and OR logic. You can do use iterative filters as many times as you want.
