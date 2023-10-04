@@ -55,25 +55,30 @@ Below the stats box is a series of five buttons, all of which act on the specifi
 * ![YouTube random](https://github.com/bsobotka/amv_tracker/blob/main/md_images/mass-function-yt-random.png) **Open random YouTube link**: Randomly select a video from this list which has a YouTube link specified and open that link. If there are no YouTube URLs specified in any of the filtered video entries (see [this](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) for details on how to add a YouTube URL to a video entry), you will get an error message and no action will be taken.
 
 * ![Mass edit](https://github.com/bsobotka/amv_tracker/blob/main/md_images/mass-function-edit.png) **Mass edit**: Clicking this button will bring up a new screen which allows you to mass edit the filtered videos. This screen has four buttons at the top:
-    * **DL thumbs from YT**: Will download thumbnails for all filtered video entries which have a YouTube URL. If a thumbnail already exists for the entry, this will overwrite that existing thumbnail.
+ * **DL thumbs from YT**: Will download thumbnails for all filtered video entries which have a YouTube URL. If a thumbnail already exists for the entry, this will overwrite that existing thumbnail.
 
-    * **Generate thumbs**: Will generate a random thumbnail image for all filtered videos which have a local file path specified. PLEASE NOTE: This can take a long time, especially if the filtered list is large.
+ * **Generate thumbs**: Will generate a random thumbnail image for all filtered videos which have a local file path specified. PLEASE NOTE: This can take a long time, especially if the filtered list is large.
 
-    * ![Delete](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-delete.png) **Delete**: Will delete all filtered videos from the selected sub-DB.
+ * ![Delete](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-delete.png) **Delete**: Will delete all filtered videos from the selected sub-DB.
 
-    * ![Help](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-help.png) **Help**: Brings up a screen that explains the functionality of the Mass Edit window.
+ * ![Help](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-help.png) **Help**: Brings up a screen that explains the functionality of the Mass Edit window.
 
 Below this are a bunch of text edit boxes and dropdown menus (henceforth referred to as "edit areas"), with corresponding radio buttons to the right. Each field that can be mass edited is included here, allowing you to edit the field and specify (based on the selected radio button) how you want the field to be actioned, on all the filtered videos. Not every edit action applies to every type of field. Below are the meanings of each edit action:
-    * **No action**: Nothing will be done to this field, even if you e.g. type something in the corresponding text box, select something in the corresponding dropdown, etc.
 
-    * **Overwrite**: Whatever you put in the corresponding edit area will overwrite that field on all filtered video entries. (For example, if you type "Hello!" in the "Comments" box and select the Overwrite radio button, all filtered videos will have their Comment field updated to read "Hello!" If there was data in any of the Comment fields before, it will be replaced with "Hello!")
+ * **No action**: Nothing will be done to this field, even if you e.g. type something in the corresponding text box, select something in the corresponding dropdown, etc.
 
-    * **Add to**: Whatever you put into the field will be added to the corresponding field on all filtered videos. If the field is a text field, your changes will be added to the end of the text field on all videos and will appear after any already-existing text. For tags, they will simply be added to the list of selected tags for all filtered video entries.
+ * **Overwrite**: Whatever you put in the corresponding edit area will overwrite that field on all filtered video entries. (For example, if you type "Hello!" in the "Comments" box and select the Overwrite radio button, all filtered videos will have their Comment field updated to read "Hello!" If there was data in any of the Comment fields before, it will be replaced with "Hello!")
 
-    * **Clear field**: All data in the corresponding field will be cleared for all filtered videos, regardless of if you changed the value(s) in the corresponding edit area.
+ * **Add to**: Whatever you put into the field will be added to the corresponding field on all filtered videos. If the field is a text field, your changes will be added to the end of the text field on all videos and will appear after any already-existing text. For tags, they will simply be added to the list of selected tags for all filtered video entries.
 
-    * **Set checked/set unchecked**: The corresponding checkbox will be checked or unchecked, accordingly, on all filtered videos.
+ * **Clear field**: All data in the corresponding field will be cleared for all filtered videos, regardless of if you changed the value(s) in the corresponding edit area.
 
-    * **Update**: Essentially the same as "Overwrite", but terminology was changed to make more sense for the two fields that this applies to (My Rating and Star Rating)
+ * **Set checked/set unchecked**: The corresponding checkbox will be checked or unchecked, accordingly, on all filtered videos.
 
-    * **Remove tags**: (Tags fields only) Will remove any of the selected tags from all filtered videos (if they exist on those videos).
+ * **Update**: Essentially the same as "Overwrite", but terminology was changed to make more sense for the two fields that this applies to (My Rating and Star Rating)
+
+ * **Remove tags**: (Tags fields only) Will remove any of the selected tags from all filtered videos (if they exist on those videos).
+
+* ![Mass add to CL](https://github.com/bsobotka/amv_tracker/blob/main/md_images/mass-function-add-to-cl.png) **Add to Custom List**: Add all filtered videos to a [Custom List](https://github.com/bsobotka/amv_tracker/wiki/Settings#custom-list-operations).
+
+* ![Export filtered](https://github.com/bsobotka/amv_tracker/blob/main/md_images/mass-function-export.png) **Export filtered videos**: Export all filtered video entries to a .csv file.
