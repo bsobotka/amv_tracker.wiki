@@ -17,7 +17,7 @@ The main window which you will be spending most of your time in looks like this,
         * [Check for update](https://github.com/bsobotka/amv_tracker/wiki/Miscellanious-functions#check-for-update)
         * [Settings](https://github.com/bsobotka/amv_tracker/wiki/Settings)
 2. [Search options](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos)
-    1. Top-level filters to select the desired [sub-DB](https://github.com/bsobotka/amv_tracker/wiki/Settings#sub-database-operations) or [Custom List](https://github.com/bsobotka/amv_tracker/wiki/Settings#custom-list-operations) to search within
+    1. [Top-level filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#sub-dbs-vs-custom-lists-radio-buttons) to select the desired [sub-DB](https://github.com/bsobotka/amv_tracker/wiki/Settings#sub-database-operations) or [Custom List](https://github.com/bsobotka/amv_tracker/wiki/Settings#custom-list-operations) to search within
     2. [Basic filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#basic-filters)
     3. Basic stats for the videos in the filtered list (section 3 in the image above)
     4. [Five additional functions](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#stats-for-displayed-videos-and-mass-functions) that act on the filtered list:
