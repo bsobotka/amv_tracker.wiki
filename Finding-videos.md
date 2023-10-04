@@ -16,7 +16,7 @@ If you have the "Sub-DBs" radio button checked, you will have access to a number
 
 * **Custom list**: This will list out all the Custom Lists you have created, and clicking on one will display all the video entries in that Custom List from the selected sub-DB. If a Custom List has video entries from multiple sub-DBs, you can see all the video entries by clicking the "Custom Lists" radio button instead of "Sub-DBs". See the ["Custom Lists radio button"](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#custom-lists-radio-button) section above for more details on this.
 
-* **Date added to database**: Gives a range of relative time frames for when videos were added to the database. Clicking any one of the listed options will display any videos added in the stated time frame. If you want to denote a specific date range instead of a relative one, please use [advanced filters]().
+* **Date added to database**: Gives a range of relative time frames for when videos were added to the database. Clicking any one of the listed options will display any videos added in the stated time frame. If you want to denote a specific date range instead of a relative one, please use [advanced filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#advanced-filters).
 
 * **Editor username**: Shows all videos from this editor. If this editor is listed as an "additional editor" on a video entry, that video entry will also be displayed.
 
