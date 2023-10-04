@@ -18,7 +18,7 @@ If you have the "Sub-DBs" radio button checked, you will have access to a number
 
 * **Date added to database**: Gives a range of relative time frames for when videos were added to the database. Clicking any one of the listed options will display any videos added in the stated time frame. If you want to denote a specific date range instead of a relative one, please use [advanced filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#advanced-filters).
 
-* **Editor username**: Shows all videos from this editor. If this editor is listed as an "additional editor" on a video entry, that video entry will also be displayed.
+* **Editor username**: Shows all videos from this editor. If this editor is listed as an "additional editor" on a video entry, that video entry will also be displayed. If you have identified one or more pseudonyms for this editor, video entries listed with such a pseudonym as the primary editor username will also be displayed.
 
 * **Favorited videos**: Shows all videos which either have the "Favorite" checkbox checked, or unchecked, depending on what you select.
 
