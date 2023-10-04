@@ -29,5 +29,5 @@ The main window which you will be spending most of your time in looks like this,
 3. [Video list](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#video-list) (this may look different depending on your view type)
 4. [Advanced filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#advanced-filters)
 5. Status bar which shows persistent AMV Tracker information
-    1. AMV Tracker [version number](https://github.com/bsobotka/amv_tracker/wiki/Miscellanious-functions#version-label)
-    2. File path to the [current working database](https://github.com/bsobotka/amv_tracker/wiki/Miscellanious-functions#current-working-database-path)
+    1. AMV Tracker [version number](https://github.com/bsobotka/amv_tracker/wiki/Miscellanious#version-label)
+    2. File path to the [current working database](https://github.com/bsobotka/amv_tracker/wiki/Miscellanious#current-working-database-path)
