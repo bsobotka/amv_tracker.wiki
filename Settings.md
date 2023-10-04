@@ -40,7 +40,8 @@ Below we will explore each tab within the Settings module in turn.
 
 This tab allows you to customize how AMV Tracker's main window -- specifically the central portion that displays your video entries -- appears.
 
-* **Search view type**: Determines your [view type](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#view-types). Please note that this can also be changed on the main window by clicking either of the two buttons in the center at the top of the window.
+* **Search view type**: Determines your [view type](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#view-types). Please note that this can also be changed on the main window by clicking either of these two buttons in the center at the top of the window:
+![List view](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-list-view.png) ![Detail view](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-detail-view.png)
 
 * **Display these fields on search (list view only)**: While in [list view](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#list-view), your video entries will be displayed in a spreadsheet-like format. Here is where you can select which columns are displayed -- a list of all available columns (sorted alphabetically) is shown on the left, while the visible columns are shown on the right. Click on a column name in the left section, then click the ">>" button to move it into the visible section. You can alter the order of the columns by clicking the up and down buttons. To remove a column from the right section, click on it and then click the "<<" button.
 
@@ -128,7 +129,7 @@ This is a free text entry field you can use to write a short description about w
 
 ![Search display](https://github.com/bsobotka/amv_tracker/blob/main/md_images/settings-library-management.png)
 
-This tab allows you to mass-edit specific data to easily correct misspellings, or to remove no longer used data. There are four different fields that contain this kind of data:
+This tab allows you to mass-edit specific data to easily correct misspellings, or to remove unused data. There are four different fields that contain this kind of data:
 * Editor username
 * Song artist
 * Song genre
