@@ -14,7 +14,7 @@ The main window which you will be spending most of your time in looks like this,
         * [List view](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#list-view)
         * [Detail view](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#detail-view)
     3. Misc AMV Tracker functions
-        * [Check for update]()
+        * [Check for update](https://github.com/bsobotka/amv_tracker/wiki/Miscellanious-functions#check-for-update)
         * [Settings](https://github.com/bsobotka/amv_tracker/wiki/Settings)
 2. [Search options](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos)
     1. Top-level filters to select the desired [sub-DB](https://github.com/bsobotka/amv_tracker/wiki/Settings#sub-database-operations) or [Custom List](https://github.com/bsobotka/amv_tracker/wiki/Settings#custom-list-operations) to search within
@@ -27,7 +27,7 @@ The main window which you will be spending most of your time in looks like this,
         * Add all filtered videos to a custom list
         * Export filtered list to a .csv file
 3. [Video list](https://github.com/bsobotka/amv_tracker/wiki/Video-list-and-view-types#video-list) (this may look different depending on your view type)
-4. [Advanced filters]()
+4. [Advanced filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#advanced-filters)
 5. Status bar which shows persistent AMV Tracker information
-    1. AMV Tracker version number
-    2. File path to the current working database
+    1. AMV Tracker [version number](https://github.com/bsobotka/amv_tracker/wiki/Miscellanious-functions#version-label)
+    2. File path to the [current working database](https://github.com/bsobotka/amv_tracker/wiki/Miscellanious-functions#current-working-database-path)
