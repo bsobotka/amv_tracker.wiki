@@ -14,7 +14,7 @@ This tab allows you to identify where this video and editor can be found on the 
 		* ![Fetch info](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-fetch.png) - URL must be entered. Click to auto-populate video and editor information with data scraped from the corresponding URL.
 
 		* ![Download video](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-download.png) - URL must be entered. Click to download video.
-			* For **YouTube** URL, download the video in highest resolution available up to 720p (if available) (NOTE: due to the library used for YouTube-related functions within AMV Tracker, this function may not always be working, in which case an error message will pop up directing you to alternatives to achieve this).
+			* ~~For **YouTube** URL, download the video in highest resolution available up to 720p (if available) (NOTE: due to the library used for YouTube-related functions within AMV Tracker, this function may not always be working, in which case an error message will pop up directing you to alternatives to achieve this).~~ This functionality has been disabled until it is fixed in the [PyTube](https://github.com/pytube/pytube) library it depends on (which, at this rate, may mean it will never work). If you want to download videos from YouTube, a Google search will lead you to many solutions.
 
 			* For **AMV.org** URL, be taken to the video's download page (NOTE: you must be logged in to your .org account and have fewer than 10 outstanding star ratings, which can be cleared on the Member's Main Page).
 
