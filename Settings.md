@@ -94,7 +94,7 @@ Custom Lists are lists of video entries that you can curate from entries within 
 
 * **Create new Custom List**: Create and name a new Custom List.
 
-* **Edit Custom List Details**: If you have created at least one Custom List, this function will allow you to both rename it and add a description of what it contains, or any notes about it that you want. This description will show up on the main window when you have selected the custom list from the [basic filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#basic-filters).
+* **Edit Custom List Details**: If you have created at least one Custom List, this function will allow you to both rename it and add a description of what it contains, or any notes about it that you want. This description will show up on the main window when you have selected the Custom List from the [basic filters](https://github.com/bsobotka/amv_tracker/wiki/Finding-videos#basic-filters).
 
 * **Delete Custom Lists**: Click this button to bring up all of your Custom Lists. You can then choose which list(s) you would like to delete. PLEASE NOTE: Deleting a Custom List <u>does not</u> remove any of its video entries from your database, it simply removes the Custom List itself.
 
