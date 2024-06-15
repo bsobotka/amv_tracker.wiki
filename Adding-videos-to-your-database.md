@@ -14,7 +14,7 @@ This tab allows you to identify where this video and editor can be found on the 
 		* ![Fetch info](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-fetch.png) - URL must be entered. Click to auto-populate video and editor information with data scraped from the corresponding URL.
 
 		* ![Download video](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-download.png) - URL must be entered. Click to download video.
-			* ~~For **YouTube** URL, download the video in highest resolution available up to 720p (if available) (NOTE: due to the library used for YouTube-related functions within AMV Tracker, this function may not always be working, in which case an error message will pop up directing you to alternatives to achieve this).~~ This functionality has been disabled until it is fixed in the [PyTube](https://github.com/pytube/pytube) library it depends on (which, at this rate, may mean it will never work). If you want to download videos from YouTube, a Google search will lead you to many solutions.
+			* For **YouTube** URL, there are several things that must be set up before this function becomes available in AMV Tracker. I have created a separate section that walks through the steps to get this working, as well as the actual process of downloading videos. Please see [here]() for more information
 
 			* For **AMV.org** URL, be taken to the video's download page (NOTE: you must be logged in to your .org account and have fewer than 10 outstanding star ratings, which can be cleared on the Member's Main Page).
 
@@ -83,6 +83,23 @@ This tab is used to both check data before it is submitted to the database, as w
 * **Add to following sub-DBs**: If you are making use of [sub-databases](https://github.com/bsobotka/amv_tracker/wiki/Settings#sub-database-operations) other than "Main database", and you want this video to go into one or more of them, choose the specific sub-DBs you want this video to be entered into here. PLEASE NOTE: At least one sub-DB must be selected in order for the video to be entered into your database.
 
 * **Add to following Custom Lists**: If you have one or more [Custom Lists](https://github.com/bsobotka/amv_tracker/wiki/Settings#custom-list-operations) and you'd like to put the video into them, select which Custom Lists you'd like to add the video to here.
+
+### Downloading videos from YouTube
+AMV Tracker has built-in functionality which allows you to download YouTube videos directly from the [Sources and URLs](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) tab in the video entry screen. Because of the extra work required by the user to enable this function, I have moved this topic to its own section. Before you are able to use this function, you must ensure the following:
+* You have downloaded [yt-dlp](https://github.com/yt-dlp/yt-dlp) and know where to find the .exe file on your machine
+* You have downloaded [ffmpeg](https://www.gyan.dev/ffmpeg/builds/). There are two methods for doing this:
+  1. The **preferred** method is to enter PowerShell (right-click on the Start Menu icon > Windows PowerShell) and type ``winget install Gyan.FFmpeg``. That's it, nothing more needs to be done.
+  2. If you don't feel comfortable doing this, you can download the "Essentials" build from the site linked above, and extract the three .exe files found in the ``/bin`` directory **to the same directory as yt-dlp.exe**.
+
+Once both yt-dlp and ffmpeg have been downloaded and/or installed, go to AMV Tracker's Settings and, on the "Data import" tab, locate yt-dlp.exe, ffmpeg.exe, and ffprobe.exe using the respective buttons. (Depending on your methods for obtaining these programs, the text boxes here may already be populated, in which case you do not need to manually locate those particular .exe files.)
+
+When all this has been completed, you can start downloading videos from YouTube from within AMV Tracker. On the video entry screen, once you populate the "Video YouTube URL" box with the URL to a YouTube video, the ![Download video](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-download.png) button will activate. Clicking it will bring up this screen:
+
+![Download from YT](https://github.com/bsobotka/amv_tracker/blob/main/md_images/download_from_youtube_window.png)
+
+* You must click the "Save video to..." button to locate the directory and specify the filename for the downloaded video before AMV Tracker will allow you to download it
+* In general, the "Download 720p" or "Download 1080p" buttons should suffice for most people. These will automatically find the best video/audio combo at the respective resolution, or if that resolution is not available, the next-highest one that is.
+* If, however, you want more control over the specific video & audio streams to download and mux, you may select both and then click the "Download selected" button. AMV Tracker will download both streams separately and then combine them, and save the video file where you specified.
 
 # Mass import video data
 AMV Tracker has two options for mass importing data -- by editor channel/.org profile, or from YouTube playlists. Each of these options are explored below.
