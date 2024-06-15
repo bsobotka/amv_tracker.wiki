@@ -8,6 +8,10 @@ Below we will explore each tab within the Settings module in turn.
 
 ![Data import](https://github.com/bsobotka/amv_tracker/blob/main/md_images/settings-data-import.png)
 
+* **Find yt-dlp.exe**: yt-dlp is an external program that AMV Tracker utilizes to download YouTube videos from the [video entry](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#single-video-entry) screen. Please follow the instructions in the Settings window, or read details [here](https://github.com/bsobotka/amv_tracker?tab=readme-ov-file#installation) or [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#downloading-videos-from-youtube) for further information.
+
+* **Find ffmpeg.exe / Find ffprobe.exe**: ffmpeg is an external program that AMV Tracker utilizes to (a) generate thumbnails from locally-stored video files, and (b) mux downloaded audio and video streams in tandem with yt-dlp, mentioned above. Please follow the instructions in the Settings window, or read details [here](https://github.com/bsobotka/amv_tracker?tab=readme-ov-file#installation) or [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#downloading-videos-from-youtube) for further information.
+
 * **Fetch amv.org data**: This will run through every video entered in AMV Tracker and, for those with AMV.org video profile URLs provided, will fetch all video data from those URLs. This function is most useful if you are [importing](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#import-from-previous-version-of-amv-tracker) a database from a v1 version of AMV Tracker and had entered video profile URLs in that database, and you want to fetch additional data that may not have been available to record in AMV Tracker v1.
 
 * **DL thumbs from YouTube**: This will run through every video entered in AMV Tracker and, for those with YouTube video URLs, will download the thumbnails for those videos.
@@ -18,9 +22,9 @@ Below we will explore each tab within the Settings module in turn.
 
 ![Data import](https://github.com/bsobotka/amv_tracker/blob/main/md_images/settings-video-entry.png)
 
-## Data checking
 **NOTE: If you make any changes on this tab, please make sure to press the "Save" button before exiting out of the Settings window.**
 
+## Data checking
 * **Data checking**: AMV Tracker can perform "checks" on manual video entries to ensure that certain fields are populated and you are not forgetting to enter data, so that your video entries remain clean and consistently populated. The fields listed here are the ones that can be subject to these inspections-- check the boxes that you would like to include. PLEASE NOTE: Tag fields will be grayed out if there are no tags defined within those tag groups. Please see the [Tag management](https://github.com/bsobotka/amv_tracker/wiki/Settings#tag-management) section below for details on how to add tags to a tag group.
 
 * **'Checks enabled' default setting**: On the [Submission rules](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#submission-rules) tab on manual video entry, there is a checkbox which, if checked, will initiate the data checks described above. With this option you can define its default setting on each new video entry.
@@ -30,8 +34,9 @@ Below we will explore each tab within the Settings module in turn.
 
 * **Auto-populate song genre**: If checked, AMV Tracker will auto-populate the song genre field if the provided artist name has been used in at least one previous database entry, and the song genre field was populated. If multiple genres have been assigned to this artist in previous entries, AMV Tracker will select the one that occurs the most frequently.
 
-* **Auto-generate thumbnails**: If checked, when you choose a local video file when [manually entering a video](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#single-video-entry), AMV Tracker will generate a random thumbnail for the video. If you don't like the thumbnail it chooses, you can click the "Generate thumbnail from video file" button to select a different one.
-**NOTE:** You must have ffmpeg installed for this to work. You can do this by entering PowerShell and typing ``winget install Gyan.FFmpeg``. Alternatively, you can download the latest FULL build of ffmpeg from [here](https://www.gyan.dev/ffmpeg/builds/), and extract the "ffmpeg.exe" and "ffprobe.exe" files from the ``bin`` directory into your AMV Tracker folder.
+* **Auto-generate thumbnails**: If checked (and you have identified the ffmpeg.exe and ffprobe.exe files as shown on the [Data import](https://github.com/bsobotka/amv_tracker/wiki/Settings#data-import) tab), AMV Tracker will automatically generate a thumbnail from a random frame of a video when you provide the local file path to the video file on the [Sources and URLs](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) tab in a manual video entry. If you don't like the thumbnail it chooses, you can always click the "Generate thumbnail" button on that screen to find a new one.
+
+* **Default video sources**: Here you can define default [Video Source](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#submission-rules) values for the various data entry points available in AMV Tracker.
 
 * **Set mutually exclusive tags**: Within tag groups, you can select tags to be "mutually exclusive", meaning if one tag is checked, one or more other tags are automatically disabled and cannot be selected on video entry. Making good use of this feature can greatly speed up tag entry and ensure consistent tag usage.
 
@@ -132,7 +137,7 @@ This is a free text entry field you can use to write a short description about w
 
 ![Search display](https://github.com/bsobotka/amv_tracker/blob/main/md_images/settings-library-management.png)
 
-This tab allows you to mass-edit specific data to easily correct misspellings, or to remove unused data. There are four different fields that contain this kind of data:
+This tab allows you to mass-edit specific data to easily correct misspellings, or to remove unused data. There are five different fields that contain this kind of data:
 * Editor username
 * Song artist
 * Song genre
