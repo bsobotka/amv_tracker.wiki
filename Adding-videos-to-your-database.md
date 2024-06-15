@@ -99,7 +99,7 @@ When all this has been completed, you can start downloading videos from YouTube 
 
 ![Download from YT](https://github.com/bsobotka/amv_tracker/blob/main/md_images/download_from_youtube_window.png)
 
-* You must click the "Save video to..." button to locate the directory and specify the filename for the downloaded video before AMV Tracker will allow you to download it
+* You must click the "Save video to..." button to locate the directory and specify the filename for the video to be downloaded before AMV Tracker will allow you to download it
 * In general, the "Download 720p" or "Download 1080p" buttons should suffice for most people. These will automatically find the best video/audio combo at the respective resolution, or if that resolution is not available, the next-highest one that is.
 * If, however, you want more control over the specific video & audio streams to download and mux, you may select both and then click the "Download selected" button. AMV Tracker will download both streams separately and then combine them, and save the video file where you specified.
 
