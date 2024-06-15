@@ -34,7 +34,7 @@ This tab allows you to identify where this video and editor can be found on the 
 
 		* ![Download thumbnail](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-download.png) - Download the YouTube thumbnail for this video. YouTube URL must be entered in the "Video YouTube URL" text box.
 
-		* ![Generate thumbnail](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-generate-thumb.png) - Generate a thumbnail from the local video file specified in the "Local file" text box. NOTE: You must have both the ffmpeg.exe and ffprobe.exe files in your base AMV Tracker directory for this to work. You can download the FULL build [here](https://www.gyan.dev/ffmpeg/builds/) and extract these two files from the 'bin' folder in the .7z file.
+		* ![Generate thumbnail](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-generate-thumb.png) - Generate a thumbnail from the local video file specified in the "Local file" text box. NOTE: You must have ffmpeg downloaded or installed on your computer for this to work. Please see [here](https://github.com/bsobotka/amv_tracker?tab=readme-ov-file#installation) or [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#downloading-videos-from-youtube) for further information.
 		
 2. Editor channels/profiles
 	* **Fetch URLs from existing entries**: If you have entered the editor's name on the "Video information" tab and this editor has at least one video entry already in your database, you can click this button to auto-populate the below four text boxes with any URLs already entered into AMV Tracker for this editor.
