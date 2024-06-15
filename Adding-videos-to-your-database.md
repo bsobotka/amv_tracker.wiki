@@ -88,7 +88,7 @@ This tab is used to both check data before it is submitted to the database, as w
 
 ### Downloading videos from YouTube
 AMV Tracker has built-in functionality which allows you to download YouTube videos directly from the [Sources and URLs](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) tab in the video entry screen. Because of the extra work required by the user to enable this function, I have moved this topic to its own section. Before you are able to use this function, you must ensure the following:
-* You have downloaded [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp) and know where to find it file on your machine.
+* You have downloaded [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp) and know where to find it on your machine.
 * You have downloaded [ffmpeg](https://www.gyan.dev/ffmpeg/builds/). There are two methods for doing this:
   1. The **preferred** method is to enter PowerShell (right-click on the Start Menu icon > Windows PowerShell) and type ``winget install Gyan.FFmpeg``. That's it, nothing more needs to be done.
   2. If you don't feel comfortable doing this, you can download the "Essentials" build from the site linked above, and extract the three .exe files found in the ``/bin`` directory **to the same directory as yt-dlp.exe**.
@@ -109,14 +109,14 @@ AMV Tracker has two options for mass importing data -- by editor channel/.org pr
 ### By YouTube channel or AMV.org editor profile
 ![Fetch by profile](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-editor-fetch.png)
 
-You can paste either the editor's YouTube channel URL or their AnimeMusicVideos.org profile URL into the text box, and when you click "Download data", AMV Tracker will fetch the video information for all videos on their channel/.org profile and import them into the database you have specified.
+You can paste either the editor's YouTube channel URL or their AnimeMusicVideos.org profile URL into the text box, and when you click "Download data", AMV Tracker will fetch the video information for all videos on their channel/.org profile and import them into the database you have specified. The "Video source" text box at the bottom of the window will populate with whatever value you have defined in AMV Tracker's [Settings](https://github.com/bsobotka/amv_tracker/wiki/Settings#video-entry-automation), and will be based on the type of URL you paste.
 
 NOTE: AMV Tracker cannot differentiate between AMV and non-AMV entries on an editor's YouTube channel, so it will import ALL videos from that channel.
 
 ### By YouTube playlist
 ![Fetch by profile](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-playlist-fetch.png)
 
-You can paste the URL to any public YouTube playlist and AMV Tracker will fetch all the videos on that playlist and import them into your database. If you have one or more Custom Lists already created before using this function, you will also be given the option to put all these videos into one of them.
+You can paste the URL to any public YouTube playlist and AMV Tracker will fetch all the videos on that playlist and import them into your database. If you have one or more Custom Lists already created before using this function, you will also be given the option to put all these videos into one of them. The "Video source" text box at the bottom of the window will populate with whatever value you have defined in AMV Tracker's [Settings](https://github.com/bsobotka/amv_tracker/wiki/Settings#video-entry-automation) once you enter the URL.
 
 NOTE: For both of the above options, if you check the "Overwrite existing entries" checkbox, and AMV Tracker detects that a video it is attempting to import is already in your database, it will overwrite any conflicting fields with the information it finds during its fetch. If "Overwrite existing entries" is left unchecked, any duplicate entries it detects will simply be ignored and whatever you already have in your database will remain untouched.
 
