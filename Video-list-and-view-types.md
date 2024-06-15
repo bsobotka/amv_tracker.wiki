@@ -36,6 +36,8 @@ Detail View is an alternative way to view video entries, by providing all video 
 
 ![Detail View](https://github.com/bsobotka/amv_tracker/blob/main/md_images/video-list-detail-view.png)
 
+* In Detail View, the video list shows only one column, which is populated in an [Editor - Video title] format; however, above the video list is an option to sort the videos by almost any field that is available in a video entry, along with two radio buttons allowing you to specify the sort order.
+
 * At the top is the thumbnail, which you can either download from YouTube or generate from a local video file. See [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) (scroll down to "Thumbnail" bullet point) for details on how to do this.
 
 * Below the thumbnail is a horizontal ribbon with several buttons that provide different functions for the selected video, as well as additional video information.
