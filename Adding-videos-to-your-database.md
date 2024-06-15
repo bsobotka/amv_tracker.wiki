@@ -14,7 +14,7 @@ This tab allows you to identify where this video and editor can be found on the 
 		* ![Fetch info](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-fetch.png) - URL must be entered. Click to auto-populate video and editor information with data scraped from the corresponding URL.
 
 		* ![Download video](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-download.png) - URL must be entered. Click to download video.
-			* For **YouTube** URL, there are several things that must be set up before this function becomes available in AMV Tracker. I have created a separate section that walks through the steps to get this working, as well as the actual process of downloading videos. Please see [here]() for more information
+			* For **YouTube** URL, there are several things that must be set up before this function becomes available in AMV Tracker. I have created a separate section that walks through the steps to get this working, as well as the actual process of downloading videos. Please see [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#downloading-videos-from-youtube) for more information.
 
 			* For **AMV.org** URL, be taken to the video's download page (NOTE: you must be logged in to your .org account and have fewer than 10 outstanding star ratings, which can be cleared on the Member's Main Page).
 
