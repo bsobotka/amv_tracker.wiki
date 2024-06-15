@@ -137,5 +137,6 @@ This tab allows you to mass-edit specific data to easily correct misspellings, o
 * Song artist
 * Song genre
 * Video footage
+* Video source
 
 Select any one of these to see all corresponding entries. Click on any one of them to either rename it to something different (all video entries in your database which have that data will be updated with the new name/spelling), or to delete it (that data will be cleared from all existing entries). PLEASE NOTE: Because "Primary editor username" is a required field on all video entries, you cannot delete usernames, you can only rename them.
