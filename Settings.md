@@ -38,9 +38,7 @@ Below we will explore each tab within the Settings module in turn.
 
 * **Default video sources**: Here you can define default [Video Source](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#submission-rules) values for the various data entry points available in AMV Tracker.
 
-* **Set mutually exclusive tags**: Within tag groups, you can select tags to be "mutually exclusive", meaning if one tag is checked, one or more other tags are automatically disabled and cannot be selected on video entry. Making good use of this feature can greatly speed up tag entry and ensure consistent tag usage.
-
-* **Custom tag logic**: You can define logic here which will automatically select tags based on what is filled out in other fields within a video entry. You can create as many rules here as you want. Only rules which have the "Enabled" checkbox checked on the right will be read; if unchecked, that rule will be ignored. Click the ![Add](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-plus.png) button to create a new rule, and fill out the fields as directed. To initiate the custom logic as you are entering video information, see the "Apply custom logic" bullet point [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#my-ratingtagscomments).
+* **Default directory for YT downloads**: Here you can select the default folder that will open when you click the "Download from YouTube" button on [manual video entry](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#single-video-entry).
 
 # Search Display
 
@@ -132,6 +130,11 @@ This box lists out all of the tags that you have defined within the selected tag
 
 ## Tag description
 This is a free text entry field you can use to write a short description about what this tag denotes. It is entirely optional. Hovering your mouse over a tag checkbox in any tag selection window within AMV Tracker will pop up whatever you have written in here for that tag. You must click the "Save desc." button below the text box for any changes you make to the text in order for those changes to stick.
+
+## Other tag functions
+* **Set mutually exclusive tags**: Within tag groups, you can select tags to be "mutually exclusive", meaning if one tag is checked, one or more other tags are automatically disabled and cannot be selected on video entry. Making good use of this feature can greatly speed up tag entry and ensure consistent tag usage.
+
+* **Custom tag logic**: You can define logic here which will automatically select tags based on what is filled out in other fields within a video entry. You can create as many rules here as you want. Only rules which have the "Enabled" checkbox checked on the right will be read; if unchecked, that rule will be ignored. Click the ![Add](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-plus.png) button to create a new rule, and fill out the fields as directed. To initiate the custom logic as you are entering video information, see the "Apply custom logic" bullet point [here](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#my-ratingtagscomments).
 
 # Library management
 
