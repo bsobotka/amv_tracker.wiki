@@ -88,7 +88,9 @@ This tab is used to both check data before it is submitted to the database, as w
 
 ### Downloading videos from YouTube
 AMV Tracker has built-in functionality which allows you to download YouTube videos directly from the [Sources and URLs](https://github.com/bsobotka/amv_tracker/wiki/Adding-videos-to-your-database#sources-and-urls) tab in the video entry screen. Because of the extra work required by the user to enable this function, I have moved this topic to its own section. Before you are able to use this function, you must ensure the following:
-* You have downloaded [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp) and know where to find it on your machine.
+* You have downloaded [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp). There are two methods for doing this:  
+  1. The **preferred** method is to enter PowerShell (right-click on the Start Menu icon > Windows PowerShell) and type ``winget install yt-dlp``. That's it, nothing more needs to be done.
+  2. If you don't feel comfortable doing this, you can download `yt-dlp.exe` from [here](https://github.com/yt-dlp/yt-dlp/releases/tag/2024.05.27), under the "Assets" header (you only need the .exe file, you can ignore all the other files listed there).
 * You have downloaded [ffmpeg](https://www.gyan.dev/ffmpeg/builds/). There are two methods for doing this:
   1. The **preferred** method is to enter PowerShell (right-click on the Start Menu icon > Windows PowerShell) and type ``winget install Gyan.FFmpeg``. That's it, nothing more needs to be done.
   2. If you don't feel comfortable doing this, you can download the "Essentials" build from the site linked above, and extract the three .exe files found in the ``/bin`` directory **to the same directory as yt-dlp.exe**.
