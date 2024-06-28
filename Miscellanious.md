@@ -8,7 +8,7 @@ If a new version of AMV Tracker is available when you start the program, you wil
 * No: Bypass and start AMV Tracker as normal. You will be reminded of the new version again the next time you start AMV Tracker.
 * No, and don't remind me again: Bypass and start AMV Tracker as normal. You will not receive any more notifications of the new version.
 
-If you select the last one, you can click the ![Check for update](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-check-for-update.png) button to bring up the dialog box again, so that you can click "Yes" and be taken to the download page. You can also use this button to manually check for a new version -- you will either see the new version dialog or a message that lets you know you are running the most current version of AMV Tracker.
+If you select the last one, the check for update will have a notification badge on it, and will look like this: ![Check for update w/notif](https://github.com/bsobotka/amv_tracker/blob/main/md_images/icon-md-check-for-update-w-notif.png) You can click this button to bring up the dialog box again, so that you can click "Yes" and be taken to the download page. You can also use this button to manually check for a new version -- you will either see the new version dialog or a message that lets you know you are running the most current version of AMV Tracker.
 
 # Version label
 At the bottom-left of the main window is a small text label letting you know which version you are running. It can be found here:
